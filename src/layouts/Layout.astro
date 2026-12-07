@@ -6,6 +6,7 @@ export interface Props {
   ogTitle?: string;
   ogDescription?: string;
   ogImage?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -15,7 +16,37 @@ const {
   ogTitle,
   ogDescription,
   ogImage = 'https://backlanegarage.ca/images/og-image.webp',
+  noindex = false,
 } = Astro.props;
+// Related guides: contextual links from service and town pages to the blog.
+// Lives in the layout so a page re-assembly does not wipe it. Only published posts.
+const G = {
+  'single-car-garage-size': 'Single car garage size in Calgary',
+  'double-garage-size': 'Double garage size: 20x20 vs 22x22 vs 24x24',
+  'garage-setbacks-calgary': 'Garage setbacks in Calgary',
+  'garage-height-calgary': 'Garage height limits and tall doors',
+  'development-permit-garage-calgary': 'When a garage needs a development permit',
+  'calgary-garage-permit': 'Calgary garage permits and fees',
+  'how-long-to-build-a-garage': 'How long it takes to build a garage',
+  'heated-garage-cost-calgary': 'Heated garage cost in Calgary',
+  'compare-garage-quotes': 'How to compare garage quotes line by line',
+  'cost-to-build-a-garage-calgary': 'Garage cost breakdown: slab, doors, heat, permits',
+  'garage-packages-explained': "What a garage package's starting price covers",
+};
+const RELATED = {
+  '/detached-garages/': ['single-car-garage-size', 'double-garage-size', 'garage-setbacks-calgary', 'how-long-to-build-a-garage'],
+  '/custom-garages/': ['garage-height-calgary', 'development-permit-garage-calgary', 'heated-garage-cost-calgary'],
+  '/garage-packages/': ['garage-packages-explained', 'compare-garage-quotes', 'single-car-garage-size'],
+  '/garage-building-cost-calgary/': ['cost-to-build-a-garage-calgary', 'compare-garage-quotes', 'heated-garage-cost-calgary'],
+  '/garage-replacement/': ['garage-setbacks-calgary', 'how-long-to-build-a-garage', 'calgary-garage-permit'],
+  '/garage-builders-airdrie/': ['garage-height-calgary', 'compare-garage-quotes', 'how-long-to-build-a-garage'],
+  '/garage-builders-cochrane/': ['garage-height-calgary', 'compare-garage-quotes', 'heated-garage-cost-calgary'],
+  '/garage-builders-okotoks/': ['garage-height-calgary', 'single-car-garage-size', 'compare-garage-quotes'],
+  '/garage-builders-chestermere/': ['garage-height-calgary', 'compare-garage-quotes', 'double-garage-size'],
+  '/garage-builders-rocky-view-county/': ['garage-height-calgary', 'heated-garage-cost-calgary', 'compare-garage-quotes'],
+  '/about/': ['compare-garage-quotes', 'calgary-garage-permit'],
+};
+const related = (RELATED[Astro.url.pathname] ?? []).map((s) => ({ href: `/blog/${s}/`, label: G[s] }));
 ---
 
 <!DOCTYPE html>
@@ -28,6 +59,7 @@ const {
   <meta name="google-site-verification" content="R_tE_vJRb144l6FmVnjZmkjECF7c09Ylb_YwU9Y9KEA" />
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex" />}
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -231,7 +263,7 @@ const {
   <div style="max-width:1220px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:76px;">
     <!-- Logo -->
     <a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none;" aria-label="Back Lane Garage Co home">
-      <img src="/logo-mark.png" width="44" height="44" alt="" aria-hidden="true" style="display:block;width:44px;height:44px;">
+      <img src="/logo-mark.webp" width="44" height="44" alt="" aria-hidden="true" style="display:block;width:44px;height:44px;">
       <span style="display:flex;flex-direction:column;line-height:1.05;">
         <span style="font-family:'Inter',sans-serif;font-weight:800;font-size:20px;color:#17191C;letter-spacing:-0.01em;">Back Lane Garage Co</span>
         <span style="font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#B85C1E;">Detached Garage Quotes Across Calgary</span>
@@ -263,7 +295,6 @@ const {
           <a href="/garage-builders-okotoks/" class="dropdown-link">Okotoks</a>
           <a href="/garage-builders-chestermere/" class="dropdown-link">Chestermere</a>
           <a href="/garage-builders-rocky-view-county/" class="dropdown-link">Rocky View County</a>
-          <a href="/well-service-moses-lake/" class="dropdown-link">Moses Lake</a>
         </div>
       </div>
       <a href="/garage-building-cost-calgary/" class="nav-link">Cost Guide</a>
@@ -299,6 +330,16 @@ const {
 
 <!-- PAGE CONTENT -->
 <slot />
+{related.length > 0 && (
+<section style="padding:48px 24px;background:#F3F2EE;border-top:1px solid #E2DED6;">
+  <div style="max-width:860px;margin:0 auto;">
+    <h2 style="font-family:'Inter',sans-serif;font-size:22px;font-weight:800;color:#17191C;margin:0 0 16px;">Related Garage Guides</h2>
+    <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;">
+      {related.map((r) => <li><a href={r.href} style="color:#B85C1E;font-weight:600;text-decoration:none;font-size:16px;">{r.label}</a></li>)}
+    </ul>
+  </div>
+</section>
+)}
 
 <!-- FOOTER -->
 <footer style="background:#17191C;color:rgba(255,255,255,0.78);padding:0;">
@@ -343,7 +384,6 @@ const {
           <li><a href="/garage-builders-okotoks/" class="footer-link">Okotoks</a></li>
           <li><a href="/garage-builders-chestermere/" class="footer-link">Chestermere</a></li>
           <li><a href="/garage-builders-rocky-view-county/" class="footer-link">Rocky View County</a></li>
-          <li><a href="/well-service-moses-lake/" class="footer-link">Moses Lake</a></li>
         </ul>
       </div>
       <!-- Contact -->
@@ -353,10 +393,6 @@ const {
           <li style="display:flex;align-items:flex-start;gap:10px;">
             <svg width="15" height="15" style="flex-shrink:0;margin-top:2px;color:#E0A46A;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.5 12 19.79 19.79 0 0 1 1.1 3.18a2 2 0 0 1 2-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.27a16 16 0 0 0 7.82 7.82l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             <a href="tel:+14035550162" class="footer-link">(403) 555-0162</a>
-          </li>
-          <li style="display:flex;align-items:flex-start;gap:10px;">
-            <svg width="15" height="15" style="flex-shrink:0;margin-top:2px;color:#E0A46A;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
-            <a href="mailto:info@backlanegarage.ca" class="footer-link">info@backlanegarage.ca</a>
           </li>
           <li style="display:flex;align-items:flex-start;gap:10px;">
             <svg width="15" height="15" style="flex-shrink:0;margin-top:2px;color:#E0A46A;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -374,7 +410,6 @@ const {
       <span>© 2026 Back Lane Garage Co. Garages are built by independent builders who quote and contract with you directly.</span>
       <div style="display:flex;gap:20px;">
         <a href="/privacy/" class="footer-link">Privacy Policy</a>
-        <a href="/terms/" class="footer-link">Terms of Service</a>
       </div>
     </div>
   </div>
