@@ -6,6 +6,7 @@ metaDescription: "Garage permit Calgary guide: when a building permit is needed,
 primaryKeyword: "garage permit calgary"
 secondaryKeywords: "calgary detached garage permit, garage building permit calgary, garage development permit calgary, calgary garage permit cost, garage setbacks calgary"
 publishedDate: "2026-09-30"
+updatedDate: "2026-12-07"
 tag: "Permits & Rules"
 subtitle: "Pour the pad before the permit is issued and the City of Calgary says it will charge double the permit fee. On a new garage, that turns a $333.84 fee into about $667.68."
 canonical: "https://backlanegarage.ca/blog/calgary-garage-permit/"
@@ -76,16 +77,6 @@ Then come the Land Use Bylaw 1P2007 limits. Sections 341, 345 and 346 cover acce
 - **Lane apron:** at least 0.6 m from the lane property line to the garage door.
 
 If your design bends any of these, that is a relaxation, and it means a development permit.
-
-## Three Examples of How the Permit Rules Play Out
-
-These are anonymised illustrations, not projects or references. Prices are what named builders advertise, not quotes from this site.
-
-**A 1958 bungalow in Bowness with a leaning single garage on the lane.** The owner wants a 22x22 double in its place. At 484 sq ft that is about 45 m2, well under 75 m2. Demolition of the old garage is usually included in the new permit, unless it carries the house's meters. Corsac Construction advertises old-garage removal "starting at $17.5/per sq.ft", which on a 240 sq ft single works out to about $4,200 if the same rate applied. The City's guidance is never to build over a gas line: move the garage at least 0.3 m away or sleeve the line, and call Click Before You Dig at 1-800-242-3447 before anyone digs.
-
-**A 2008 Evanston two-storey with a gravel parking pad.** The family wants a 24x24 before winter. That is 576 sq ft, about 53.5 m2. The City says a garage slab over 55 m2 without a concrete foundation 1.2 m below grade needs a slab designed by a professional engineer, while a detached one-storey garage under 55 m2 may sit on a 100 mm floating slab. So a 24x24 sits just under the line, and a 26x26 is over it. Corsac advertises a 24x24 double from $29,900 plus GST with the electrical permit and inspection included, and Calgary Garage Builders Ltd from $31,995 plus GST. Those are starting prices and inclusions differ. The permit question for this owner is setbacks: 0.6 m to the side and rear lines and 1.0 m clear of the house.
-
-**A pickup owner in Signal Hill who needs a 9-foot door.** A 9-foot door is about 2.74 m, so standard 8-foot walls will not do. The City's development permit trigger starts at a wall-to-truss height over 3 m, and the bylaw caps the garage at 4.6 m overall and 3.0 m at the eaveline. Whether this design crosses the line depends on the truss and door detail, and a builder has to work that out on paper before you commit. If it does, expect the 10 to 12 week path. Precision Construction & Decora describes oversized, triple or tall-door garages at $90,000 to $140,000+ as typical market ranges, not fixed prices. For more on sizes, see [double garage sizes](/blog/double-garage-size/).
 
 ## Garage Permit Calgary Rules Change Outside the City Limits
 

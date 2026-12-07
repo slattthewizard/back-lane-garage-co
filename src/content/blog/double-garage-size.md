@@ -6,6 +6,7 @@ metaDescription: "Which double garage size fits real vehicles? Compare 20x20, 22
 primaryKeyword: "double garage size"
 secondaryKeywords: "double car garage size, 20x20 vs 24x24 garage, 22x22 garage, double garage dimensions, best size for a double garage"
 publishedDate: "2026-09-30"
+updatedDate: "2026-12-07"
 tag: "Planning & Design"
 subtitle: "A 20x20 garage looks roomy on a brochure. Then the crew-cab pickup goes in, the second vehicle goes in beside it, and someone is sliding out sideways with a door handle in their ribs."
 canonical: "https://backlanegarage.ca/blog/double-garage-size/"
@@ -76,16 +77,6 @@ Height and door. The bylaw caps a garage at 4.6 m from the finished floor and 3.
 Lane and lot. The apron from the lane property line to the door must be at least 0.6 m. Side and rear setbacks start at 0.6 m, with 1.2 m where the line is shared with a street, and there must be at least 1.0 m between the garage and the house. On a narrow inner-city lot, these setbacks, not your wishlist, often set the maximum width.
 
 For the application side, [the Calgary garage permit guide](/blog/calgary-garage-permit/) walks through who applies and what the City asks for. The City's own page is [Garage, shed, gazebo and similar structures](https://www.calgary.ca/development/home-building/garages-sheds.html), and its slab guidance sits in [Regulation Bulletin RB14-011](https://www.calgary.ca/content/dam/www/pda/pd/documents/building/regulation_bulletins/2014-bulletins/regulation-bulletin-rb14-011.pdf).
-
-## Three example decisions (anonymised illustrations)
-
-These are illustrations of how the size question plays out, not case studies or real projects.
-
-**A 2008 Evanston two-storey with a gravel parking pad.** The family owns a mid-size SUV and a sedan and wants both indoors before winter. A 20x20 fits them, but with door swing in mind they price a 22x22 as well. At Corsac's published starting prices the step is $1,600 + GST. That is a small amount for width they cannot add later. They still need a slab, a service and the permit, all of which vary by quote.
-
-**An Airdrie family comparing a 22x22 and a 24x24 package.** At Calgary Garage Builders' published prices the gap is $4,295 + GST. Airdrie adds its own rules. A permit is required for all garages over 10 m2, the garage may not exceed 5 m to the peak or the height of the house, whichever is smaller, and there can be no windows, doors or vents within 1.2 m of a property line. Since 1 March 2026 roof truss designs need an Alberta engineer's seal in Airdrie. They check which of these their builder's package already covers, and with the Town whether a 24x24 fits their setbacks.
-
-**A pickup owner in Signal Hill who needs a 9-foot door.** A standard 7 or 8 foot door is out, and 8 foot walls will not do. A 9.5 foot wall is a start, but a tall door also needs a header, and the City asks for a development permit if the wall-to-truss height goes over 3 m (about 9 feet 10 inches). The owner asks builders for a written quote on the wall height and door, because that price is not in any published package. A heated oversized garage also lands in the $90,000 to $140,000 or more range that one builder publishes as a market range.
 
 ## How to choose your double garage size before you get quotes
 

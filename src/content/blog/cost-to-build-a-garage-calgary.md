@@ -1,11 +1,12 @@
 ---
 title: "Cost to Build a Garage in Calgary: What the Published Prices Actually Cover"
 navTitle: "Cost to Build a Garage in What"
-metaTitle: "Cost to Build a Garage in Calgary: 2026 Price Guide"
+metaTitle: "Garage Cost Breakdown Calgary: Slab, Doors, Heat, Permits"
 metaDescription: "What the cost to build a garage in Calgary looks like in 2026: published builder prices, add-ons, permit fees and what to ask before you compare quotes."
 primaryKeyword: "cost to build a garage"
 secondaryKeywords: "garage building cost Calgary, how much does a detached garage cost, detached garage cost Calgary, double garage cost Calgary, garage permit fees Calgary"
 publishedDate: "2026-09-30"
+updatedDate: "2026-12-07"
 tag: "Costs & Quotes"
 subtitle: "One Calgary builder advertises a double garage from $27,500 plus GST. Another builder's turnkey guide puts a finished double at $55,000 to $90,000. Both can be honest."
 canonical: "https://backlanegarage.ca/blog/cost-to-build-a-garage-calgary/"
@@ -21,7 +22,7 @@ faq:
 ---
 One Calgary builder advertises a double garage from $27,500 plus GST. Another builder's turnkey guide puts a finished double at $55,000 to $90,000. Both can be honest. The gap between them is where most budgets for the cost to build a garage go wrong.
 
-Below are the numbers Calgary builders and the City publish, with the source named for each, plus what sits between a package's "starting from" price and a garage with heat, lights and a door you like. None of it is a quote. Every figure is one firm's advertised price or one body's published fee.
+Below are the numbers Calgary builders and the City publish, with the source named for each, plus what sits between a package's "starting from" price and a garage with heat, lights and a door you like. None of it is a quote. Every figure is one firm's advertised price or one body's published fee. For the package prices builders advertise, size by size, see the [detached garage cost guide](/garage-building-cost-calgary/).
 
 If you already want written numbers, call (403) 555-0162 and ask for quotes from independent Calgary garage builders, or [use the quote form](/#contact). An independent builder quotes and contracts with you directly. This site advertises for those builders; it does not build, permit or manage the work.
 
@@ -49,16 +50,6 @@ Here are the published figures side by side.
 Precision Construction & Decora calls its ranges typical market ranges, not fixed prices. Read every row that way. Use it to frame your questions, not as a budget.
 
 What each package includes explains much of the spread. Corsac's package lists a 4" to 5" pad with a 6" curb, 2x4 framing with 8' walls, 40-amp service with a subpanel, and the garage electrical permit and inspection. Calgary Garage Builders lists a slab, framing and roof, vinyl siding, a 16x7 overhead door and 15-amp service. Venkor lists a 4" slab with a 6" curb wall, 9.5' walls, a 240V 30A subpanel, and says City permits and design drawings are in its quote. Three doubles at nearly the same price turn out to be three different garages.
-
-## Three Examples: What a Garage Budget Looks Like on the Lot
-
-These anonymised illustrations are built from the published figures above. They are not past projects, and the arithmetic is a sketch, not a builder's quote.
-
-**A 1958 bungalow in Bowness with a leaning 14x22 single.** The old garage is 308 sq ft. Corsac advertises removal from $17.50 per sq ft, including the old pad, fencing and capping electrical and gas. At that rate, 308 sq ft comes to $5,390 before anything new goes up, if a builder charged the same. For the new garage, Precision Construction & Decora's finished single range is $35,000 to $55,000, while Venkor advertises a 14x20 single from $20,861. The City says demolishing an old detached garage usually needs no separate demolition permit when a new garage replaces it, unless it is independently serviced or carries the house's meters. Do not assume the new garage can sit on the old footprint; ask the builder and the City about current setbacks. More on the [garage replacement page](/garage-replacement/).
-
-**An Airdrie family on a gravel pad comparing a 22x22 and a 24x24.** Corsac's 24x24 is $2,400 above its 22x22 (both plus GST). Calgary Garage Builders' step is $4,295, and Venkor's is $4,862. A 24x24 is 576 sq ft, about 53.5 m2, which sits just under the 55 m2 line where the City says a slab without a concrete foundation 1.2 m below grade needs a professional engineer's design. Airdrie requires a building permit for every garage over 10 m2 and a Real Property Report, and since 1 March 2026 roof truss designs need an Alberta engineer's seal in Airdrie and Rocky View County. Ask whether stamped truss drawings are in each price. The [double garage size guide](/blog/double-garage-size/) covers what the extra two feet buys.
-
-**A Springbank acreage owner planning a heated triple.** Venkor advertises a 30x24 triple from $48,606, and Corsac a 36x20 triple at $49,000 plus GST, which it says needs an engineered pad with stamped drawings. Both are 720 sq ft, about 66.9 m2, so the 55 m2 slab rule is in play. Rocky View County says pre-engineered slab designs exist for single-storey garages and that truss layouts must be engineer-stamped. Heat is where this budget jumps. Precision Construction & Decora puts in-floor heat at $6,000 to $12,000 extra and a forced-air or radiant tube heater at $2,500 to $6,000. Corsac advertises a gas heater package at $6,600 that includes the underground line, trenching, permits and dedicated electrical. These add-ons come on top of the starting price, so ask each builder to price the same finished spec.
 
 ## What Adds to the Cost of Building a Garage
 

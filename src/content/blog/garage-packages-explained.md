@@ -6,6 +6,7 @@ metaDescription: "Garage packages in Calgary advertise low 'starting from' price
 primaryKeyword: "garage packages"
 secondaryKeywords: "garage package Calgary, detached garage package price, what is included in a garage package, garage package quotes"
 publishedDate: "2026-09-30"
+updatedDate: "2026-12-07"
 tag: "Costs & Quotes"
 subtitle: "Corsac Construction advertises a 22x22 double garage from $27,500 plus GST. Precision Construction & Decora, in a cost guide, puts a finished double of about the same footprint at $55,000 to $90,000..."
 canonical: "https://backlanegarage.ca/blog/garage-packages-explained/"
@@ -71,18 +72,6 @@ Electrical beyond the basics. Falcon says basic service runs $800 to $1,500 and 
 Removing the old garage. Corsac advertises removal of an existing detached garage starting at $17.50 per square foot. That covers the old pad, fencing and capping electrical and gas. On a 12x20 single (240 sq ft), that rate works out to about $4,200. That is arithmetic on an advertised rate, not a quote.
 
 Site conditions. A sloped lot, poor lane access or a buried gas line can change the work, and no package price can account for them before someone visits. Before anyone digs, call Click Before You Dig at 1-800-242-3447. The City's guidance is never to build over a gas line: the garage must sit at least 0.3 m away, or the line must be sleeved.
-
-## Three examples of how a garage package number moves
-
-These are anonymised illustrations, not case studies or references. They use only figures advertised by the named firms and simple addition.
-
-A 2008 Evanston two-storey with a gravel parking pad. The owners want two cars inside before winter. They start with Corsac's 22x22 at $27,500 plus GST. They then add Corsac's $6,600 gas heater package and Precision Construction & Decora's $6,000 low end for insulation and drywall. That totals $40,100 before GST and before any door upgrade, extra electrical or site work. It is not a quote, since the figures come from different firms, but it shows how a $27,500 headline becomes a $40,000-plus conversation.
-
-An Airdrie family comparing a 22x22 and a 24x24. A 22x22 is 484 sq ft and a 24x24 is 576 sq ft, about 53.5 m2. Calgary Garage Builders advertises $27,700 plus GST and $31,995 plus GST for those sizes, a difference of $4,295. Corsac's pair is $27,500 and $29,900 plus GST, a $2,400 difference. Venkor's are $30,126 and $34,988, a $4,862 difference.
-
-Airdrie has its own rules. A permit is needed for any garage over 10 m2, and the town restricts windows, doors and vents within 1.2 m of a property line. Since 1 March 2026, roof truss designs in Airdrie and Rocky View County need an Alberta engineer's seal, under provincial STANDATA. Ask the builder whether that is in the package price.
-
-A Springbank acreage owner planning a heated triple garage. Corsac's 36x20 triple is $49,000 plus GST and Venkor's 30x24 triple is $48,606. Corsac notes that a triple needs an engineered pad with stamped drawings. The insulation and heating figures above are for doubles, so a heated triple is a separate quote. Precision Construction & Decora puts an oversized, triple or tall-door garage at $90,000 to $140,000 plus. Rocky View County also requires engineer-stamped truss layouts, and its size and height limits vary by district, so confirm with the County before you settle on dimensions.
 
 ## Permits and engineering: what a garage package may or may not cover
 
